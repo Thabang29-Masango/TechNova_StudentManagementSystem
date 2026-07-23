@@ -1,60 +1,48 @@
 # TechNova_StudentManagementSystem
-A console-based Java Student Management System featuring CRUD operations and file handling, developed as part of the TechNova Java Programming Internship.
 # 🎓 Student Management System
 
-## 📌 Description
+## 📌 Overview
 
-This is a console-based Java application developed as part of the TechNova Java Programming Internship.
+This project was developed as part of the **TechNova Java Programming Internship**.
 
-The system allows users to manage student records through a simple menu-driven interface.
+The Student Management System is a console-based Java application that allows users to manage student records through a menu-driven interface.
 
----
-
-## 🚀 Features
+## ✨ Features
 
 - Add Student
 - Display Students
 - Update Student Marks
 - Delete Student
-- Save Student Records to File
+- Save Student Records to a File
 - Load Student Records Automatically
 
----
-
-## 🛠 Technologies Used
+## 💻 Technologies Used
 
 - Java
-- NetBeans IDE
+- Apache NetBeans IDE
 - Object-Oriented Programming (OOP)
 - ArrayList
 - File Handling
 
----
+## 📖 Concepts Demonstrated
 
-## 📚 Concepts Learned
-
-- Classes & Objects
+- Classes and Objects
 - Constructors
 - Methods
 - Encapsulation
-- ArrayList
-- Scanner
-- File Handling
+- Collections (ArrayList)
 - CRUD Operations
+- File Handling
 
----
+## ▶️ How to Run
 
-## ▶ How to Run
+1. Open the project in Apache NetBeans.
+2. Run the application.
+3. Select an option from the menu.
+4. Manage student records.
 
-1. Open the project in NetBeans.
-2. Run the project.
-3. Choose an option from the menu.
-4. Add, view, update or delete student records.
+## 👨‍💻 Developer
 
----
+**Thabang Kenneth Masango**
 
-## 👨‍💻 Author
-
-Thabang Kenneth Masango
-
-Completed during the TechNova Java Programming Internship.
+Developed during the TechNova Java Programming Internship.
